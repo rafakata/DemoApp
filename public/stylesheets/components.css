@@ -1,0 +1,45 @@
+:root{
+    --primary-background-color: #1e3c72;
+    --primary-color: #1e3c72;
+    --prmary-background-hover:#2a5298;
+    --secondary-background: #fff;
+    --secondary-color: #fff;
+    --secondary-background-hover: #2a5298;
+  
+}
+
+.btn {
+    background: var(primary-background-color);
+    color:var(primary-color);
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(30,60,114,0.1);
+  
+    &:hover {
+      background:var(prmary-background-hover);
+      color: #fff;
+    }
+  }
+  .btn-secondary {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+  }
+  .btn-secondary:hover {
+    background: #fff;
+    color: #2a5298;
+  }
+
+  .footer {
+    background: #1e3c72;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    position: relative;
+    width: 100%;
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
